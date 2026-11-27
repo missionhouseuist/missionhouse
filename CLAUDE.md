@@ -69,7 +69,8 @@ list: showing every date as free invites double bookings.
 - **UK English** throughout (licence, organise, colour).
 - Contact address is `rental@missionhouse.co.uk`. Not `bookings@`.
 - `public/handbook.pdf` is built elsewhere — from `GuestHandbook.md` in the Cowork
-  project folder via `_tools/build_handbook.py`, then LibreOffice. Don't edit it here;
+  project folder via `_tools/build_handbook.py`. Publish **`GuestHandbook_Guest.pdf`**
+  (internal section 22 stripped), never the full `GuestHandbook.pdf`. Don't edit it here;
   it is fetched live by the pre-arrival email, so a stale commit reaches guests.
 - `dist/` is committed but stale and unused — Vercel builds from source. Ignore it.
 
